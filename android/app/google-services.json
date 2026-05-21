@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "255110332147",
+    "project_id": "fir-agustin",
+    "storage_bucket": "fir-agustin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255110332147:android:f689ad9d671c16e0920186",
+        "android_client_info": {
+          "package_name": "com.example.lostandfound"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKuaA9LeVK1ntJED_RbhS8ShLpASybrek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
